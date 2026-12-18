@@ -1,0 +1,35 @@
+# ---------------------------------------------------------------
+# Vicyos Music
+# ---------------------------------------------------------------
+
+# Custom launcher Activity used with audio_service
+-keep class com.vicyos.music.MyAudioActivity { *; }
+
+
+# ---------------------------------------------------------------
+# audio_service / Ryan Heise
+# ---------------------------------------------------------------
+
+# Media playback foreground service
+-keep class com.ryanheise.audioservice.AudioService { *; }
+
+# Media button receiver used by notification / headset controls
+-keep class com.ryanheise.audioservice.MediaButtonReceiver { *; }
+
+
+# ---------------------------------------------------------------
+# FFmpegKit
+# ---------------------------------------------------------------
+
+-keep class com.antonkarpenko.ffmpegkit.** { *; }
+-keep class com.arthenica.ffmpegkit.** { *; }
+
+
+# ---------------------------------------------------------------
+# Keep annotations and generic signatures
+# ---------------------------------------------------------------
+
+-keepattributes *Annotation*
+-keepattributes Signature
+-keepattributes InnerClasses
+-keepattributes EnclosingMethod

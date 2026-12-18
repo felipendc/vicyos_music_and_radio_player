@@ -1,0 +1,10 @@
+After setting up the Flutter full dev environment, Open a new flutter project on Android Studio, 
+then import the vicyos_music_app to the Android Studio IDE.
+
+
+Open this file:
+
+vicyos_music_app_iap\android\settings.gradle.kts
+And click on Link gradle file and load files
+
+This way, the gradle features will be enabled automatically.

@@ -1,0 +1,239 @@
+name: vicyos_music
+description: "A new Flutter project."
+# The following line prevents the package from being accidentally published to
+# pub.dev using `flutter pub publish`. This is preferred for private packages.
+publish_to: 'none' # Remove this line if you wish to publish to pub.dev
+
+# The following defines the version and build number for your application.
+# A version number is three numbers separated by dots, like 1.2.43
+# followed by an optional build number separated by a +.
+# Both the version and the builder number may be overridden in flutter
+# build by specifying --build-name and --build-number, respectively.
+# In Android, build-name is used as versionName while build-number used as versionCode.
+# Read more about Android versioning at https://developer.android.com/studio/publish/versioning
+# In iOS, build-name is used as CFBundleShortVersionString while build-number is used as CFBundleVersion.
+# Read more about iOS versioning at
+# https://developer.apple.com/library/archive/documentation/General/Reference/InfoPlistKeyReference/Articles/CoreFoundationKeys.html
+# In Windows, build-name is used as the major, minor, and patch parts
+# of the product and file versions while build-number is used as the build suffix.
+#
+#  1.2.3 → Version Name
+#  1 → Major version (main version, big changes)
+#  2 → Minor version (improvements and new features)
+#  3 → Patch version (bug fixes)
+#
+#  +4 → Version Code
+#  This number (after the +) is only for Android and represents the build number of the app.
+
+## Updated on 12-18-2026
+version: 4.1.27+77
+
+environment:
+  sdk: ^3.12.2
+
+# Dependencies specify other packages that your package needs in order to work.
+# To automatically upgrade your package dependencies to the latest versions
+# consider running `flutter pub upgrade --major-versions`. Alternatively,
+# dependencies can be manually updated by changing the version numbers below to
+# the latest version available on pub.dev. To see which dependencies have newer
+# versions available, run `flutter pub outdated`.
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  flutter_localizations:
+    sdk: flutter
+  intl: ^0.20.2
+
+  sleek_circular_slider:
+    git:
+      url: https://github.com/VicyosMusicPlayerPlugins/vicyos_music_sleek_circular_slider_flutter.git
+      ref: vicyos_main
+
+  wave_progress_widget:
+    git:
+      url: https://github.com/VicyosMusicPlayerPlugins/vicyos_music_wave_progress_flutter.git
+      ref: vicyos_main
+
+  loading_animation_widget:
+    git:
+      url: https://github.com/VicyosMusicPlayerPlugins/vicyos_music_loading_animation_widget.git
+      ref: vicyos_main
+
+  just_audio:
+    git:
+      url: https://github.com/VicyosMusicPlayerPlugins/vicyos_just_audio.git
+      ref: minor
+      #     path: path/of/the/plugin/here we have pubspec.yaml
+      path: just_audio
+
+  ffmpeg_kit_flutter_new:
+    git:
+      url: https://github.com/VicyosMusicPlayerPlugins/vicyos_ffmpeg_kit_flutter_new_full_gpl.git
+      ref: master
+
+  media_scanner:
+    git:
+      url: https://github.com/VicyosMusicPlayerPlugins/vicyos_media_scanner.git
+      ref: master
+
+
+  audioplayers: ^6.8.1
+  #  just_audio: ^0.10.5 # Using my git repo for now
+  #  ffmpeg_kit_flutter_new: ^4.5.3 # Full-GPL version
+  #  media_scanner: ^2.2.1
+  audio_session: ^0.2.4
+  just_audio_background: ^0.0.1-beta.17
+  audio_service: ^0.18.19
+  provider: ^6.1.5+1
+  path_provider: ^2.1.6
+  path: ^1.9.1
+  volume_controller: ^3.6.0
+  file_picker: ^12.0.0-beta.5
+  permission_handler: ^13.1.1
+  uuid: ^4.6.0
+  flutter_launcher_icons: ^0.14.4
+  marquee: ^2.3.0
+  share_plus: ^13.3.0
+  flutter_native_splash: ^2.4.8
+  http: ^1.6.0
+  sqflite: ^2.4.8
+  flutter_sound: ^9.30.0
+  url_launcher: 6.3.2
+  package_info_plus: ^10.2.1
+  in_app_purchase: ^3.3.0
+  shared_preferences: ^2.5.5
+
+
+#dependency_overrides:
+##  jni: ^1.0.1
+#  jni:
+#    git:
+#      url: https://github.com/VicyosMusicPlayerPlugins/vicyos_jni.git
+#      ref: main
+#    # path: pkgs/jni # To fix jni couldn't find func kotlin{}
+
+
+  material_ui: any
+  cupertino_ui: any
+flutter_icons:
+  android: true
+  image_path: "assets/img/vicyos_logos/vicyos_music_icon_only.png"
+  #  flutter pub run flutter_launcher_icons
+
+  # The following adds the Cupertino Icons font to your application.
+  # Use with the CupertinoIcons class for iOS style icons.
+  cupertino_icons: ^1.0.8
+
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+
+    # The "flutter_lints" package below contains a set of recommended lints to
+    # encourage good coding practices. The lint set provided by the package is
+    # activated in the `analysis_options.yaml` file located at the root of your
+    # package. See that file for information about deactivating specific lint
+    # rules and activating additional ones.
+  flutter_lints: ^6.0.0
+
+# For information on the generic Dart part of this file, see the
+# following page: https://dart.dev/tools/pub/pubspec
+
+# The following section is specific to Flutter packages.
+flutter:
+  generate: true
+
+  # The following line ensures that the Material Icons font is
+  # included with your application, so that you can use the icons in
+  # the material Icons class.
+  uses-material-design: true
+
+  # To add assets to your application, add an assets section, like this:
+  assets:
+    - assets/img/
+    - assets/img/pics/
+    - assets/img/radio/
+    - assets/img/radio_station_logos/
+    - assets/img/bottom_player/
+    - assets/img/default_album_art/
+    - assets/img/vicyos_logos/
+    - assets/img/repeat_mode/
+    - assets/img/speed_rate/
+    - assets/img/bottomsheet/
+    - assets/img/player/
+    - assets/img/menu/
+    - assets/img/playlist/
+    - assets/img/snackbar/
+    - assets/img/sleep/
+    - assets/img/license/
+    - assets/img/media_icons/
+
+    #   - images/a_dot_ham.jpeg
+    # An image asset can refer to one or more resolution-specific "variants", see
+    # https://flutter.dev/assets-and-images/#resolution-aware
+
+    # For details regarding adding assets from package dependencies, see
+    # https://flutter.dev/assets-and-images/#from-packages
+
+    # To add custom fonts to your application, add a fonts section here,
+    # in this "flutter" section. Each entry in this list should have a
+    # "family" key with the font family name, and a "fonts" key with a
+    # list giving the asset and other descriptors for the font. For
+    # example:
+    # fonts:
+    #   - family: Schyler
+    #     fonts:
+    #       - asset: fonts/Schyler-Regular.ttf
+    #       - asset: fonts/Schyler-Italic.ttf
+    #         style: italic
+    #   - family: Trajan Pro
+    #     fonts:
+    #       - asset: fonts/TrajanPro.ttf
+    #       - asset: fonts/TrajanPro_Bold.ttf
+    #         weight: 700
+    #
+    # For details regarding fonts from package dependencies,
+    # see https://flutter.dev/custom-fonts/#from-packages
+
+  #  fonts:
+  #    - family: Roboto
+  #      fonts:
+  #        - asset: assets/fonts/MinhaFonte-Regular.ttf
+  #        - asset: assets/fonts/MinhaFonte-Bold.ttf
+  #          weight: 700
+  #        - asset: assets/fonts/MinhaFonte-Italic.ttf
+  #          style: italic
+
+  fonts:
+    - family: RobotoRegular
+      fonts:
+        - asset: assets/fonts/Roboto-VariableFont_wdth,wght.ttf
+
+    - family: NotoSans
+      fonts:
+        - asset: assets/fonts/NotoSans-VariableFont_wdth,wght.ttf
+
+    - family: MiSansLatinVF
+      fonts:
+        - asset: assets/fonts/MiSansLatinVF.ttf
+
+#    - family: RobotoCondensed
+#      fonts:
+#        - asset: assets/fonts/Roboto/Roboto_Condensed-Regular.ttf
+#
+#    - family: RobotoCondensedBold
+#      fonts:
+#        - asset: assets/fonts/Roboto/Roboto_Condensed-Bold.ttf
+
+localization:
+  arb-dir: lib/l10n
+  template-arb-file: app_en.arb
+  output-localization-file: app_localizations.dart
+
+flutter_native_splash:
+  # dart flutter_native_splash:remove
+  # dart run flutter_native_splash:create
+  color: "#181B2C"
+  android: true
